@@ -1,6 +1,6 @@
 markdown
 
-# 📡 Telecom Real-Time Data Warehouse — End-to-End Data Engineering Project (Kafka • Spark • Snowflake • Power BI)
+# 📡 Telecom Real-Time Data Warehouse — End-to-End Data Engineering Project ( Hadoop • Kafka • Spark • Snowflake • Power BI)
 
 <p align="center">
   <img src="docs/architecture.png" alt="Architecture" width="100%"/>
